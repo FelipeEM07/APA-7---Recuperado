@@ -1851,10 +1851,9 @@
         <text prefix="https://doi.org/" variable="DOI"/>
       </if>
       <else-if type="webpage" variable="URL">
-        <group delimiter=" ">
-          <text value="Recuperado el"/>
-          <date form="text" variable="accessed"/>
-          <text value=", de"/>
+        <group delimiter="">
+          <text value="Recuperado el" suffix=" "/>
+          <date form="text" variable="accessed" suffix=", de "/>
           <text variable="URL"/>
         </group>
       </else-if>
