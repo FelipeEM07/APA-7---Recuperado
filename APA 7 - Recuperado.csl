@@ -1852,7 +1852,7 @@
       </if>
       <else-if type="webpage" variable="URL">
         <group delimiter="">
-          <text value="Recuperado el" suffix=" "/>
+          <text value="Recuperado el "/>
           <date form="text" variable="accessed" suffix=", de "/>
           <text variable="URL"/>
         </group>
